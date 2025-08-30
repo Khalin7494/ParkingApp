@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- Verweis auf das Parent-POM. Dieses Modul erbt alle zentralen Konfigurationen -->
+    <!-- (wie Properties und Dependency Management) vom Parent. -->
+    <parent>
+        <groupId>com.example</groupId>
+        <artifactId>ParkingApp</artifactId>
+        <version>1.0-SNAPSHOT</version>
+    </parent>
+
+    <!-- Eindeutige ID für dieses Modul -->
+    <artifactId>Parkhaus</artifactId>
+    <name>Parkhaus</name>
+
+    <!-- Abhängigkeiten, die spezifisch für das 'Parkhaus'-Modul benötigt werden. -->
+    <dependencies>
+        <!-- Oracle-Datenbanktreiber für die Kommunikation mit der Datenbank. -->
+        <!-- Die Version wird aus dem <dependencyManagement> des Parent-POM geerbt. -->
+        <dependency>
+            <groupId>com.oracle.database.jdbc</groupId>
+            <artifactId>ojdbc11</artifactId>
+        </dependency>
+
+        <!-- JUnit 5 API für das Schreiben von Tests. -->
+        <!-- 'scope=test' bedeutet, dass diese Abhängigkeit nur für Tests benötigt wird und nicht Teil des finalen JARs wird. -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter-api</artifactId>
+            <version>${junit.version}</version>
+            <scope>test</scope>
+        </dependency>
+        <!-- JUnit 5 Engine zum Ausführen der Tests. -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter-engine</artifactId>
+            <version>${junit.version}</version>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- Mockito-Framework zum Erstellen von Mock-Objekten in den Tests. -->
+        <dependency>
+            <groupId>org.mockito</groupId>
+            <artifactId>mockito-core</artifactId>
+            <version>5.11.0</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.mockito</groupId>
+            <artifactId>mockito-junit-jupiter</artifactId>
+            <version>5.11.0</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>

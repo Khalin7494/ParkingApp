@@ -1,0 +1,13 @@
+EN:
+End-User License Agreement (EULA)
+
+This software is provided "as is", without warranty of any kind, express or implied.
+
+By installing or using this software, you agree to be bound by the terms of this agreement.
+
+DE:
+Endbenutzer-Lizenzvereinbarung (EULA)
+
+Diese Software wird „wie besehen“ und ohne jegliche ausdrückliche oder stillschweigende Gewährleistung bereitgestellt.
+
+Mit der Installation oder Nutzung dieser Software erklären Sie sich mit den Bedingungen dieser Vereinbarung einverstanden.

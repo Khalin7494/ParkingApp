@@ -1,0 +1,297 @@
+.credits-window {
+    -fx-background-color: #000000;
+}
+
+.status-box {
+        -fx-background-color: #271140;
+        -fx-background-color: #220e38;
+        -fx-background-color: #2e134d;
+        -fx-background-color: #24103b;
+
+}
+
+.status-box-headline {
+    -fx-background-color: #8f0e33;
+    -fx-background-color: #271140;
+    -fx-background-color: #24103b;
+    -fx-background-color: #1f0e33;
+}
+
+.neon-card-headline {
+
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-background-color: #1f0e33;
+    /* -fx-font-weight: 600; */
+}
+
+/* Für Spalten-Layout o. ä. */
+.cards-container {
+    -fx-spacing: 16;
+    -fx-padding: 24;
+    -fx-background-color: #1f0e33;
+
+}
+
+/* Grundlayout der Neon Cards – rein statisch, Animation kommt aus Java */
+.neon-card {
+    -fx-background-color: linear-gradient(to bottom, #2A2144, #1A1631);
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+    -fx-border-width: 2;          /* Farbe wird vom Animator überschrieben */
+    -fx-border-color: rgba(255,255,255,0.08);
+
+    -fx-padding: 18 22 18 22;
+
+    /* leichtes inneres Spacing zum unteren Rand */
+    -fx-label-padding: 2 2 8 2;
+
+    -fx-min-width: 600px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 18 22 18 30; /* top right bottom left */
+
+}
+
+.neon-card-label {
+
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    /* -fx-font-weight: 600; */
+}
+
+/* Optional: Container-Hintergrund (Dark-Mode) */
+.root-dark {
+    -fx-background-color: #0C0A1A;
+}
+
+
+#status-window {
+    -fx-background-color: #522285;
+}
+
+.box-container {
+    -fx-background-color: #522285;
+}
+
+.menu-bar-container {
+    /*-fx-text-fill: white;*/
+
+    -fx-background-color: #6b32a8;
+    -fx-background-color: #e33de3;
+    -fx-background-color: #222222;
+}
+
+.menu-bar-item {
+    /*-fx-text-fill: white;*/
+    -fx-background-color: #333333;
+}
+
+.menu-bar {
+    /*-fx-background-color: #333333; */  /* Hintergrund der Menüleiste */
+}
+
+.menu-bar .label {
+    -fx-text-fill: white;           /* Textfarbe der Hauptmenüs */
+}
+
+.context-menu {
+    -fx-background-color: #222222;  /* Hintergrund des Dropdowns */
+}
+
+.context-menu .label {
+    -fx-text-fill: lightgray;       /* Textfarbe der Einträge */
+}
+
+
+.toolbar-container {
+    /*-fx-background-color: #a62aa8;*/
+        -fx-background-color: #1f0e33;
+}
+
+.search-button {
+    -fx-background-color: transparent;
+    -fx-background-size: 40px 40px; /*30px 30px*/
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+    -fx-min-width: 0px;
+    -fx-min-height: 0px;
+
+    /*-fx-background-image: url("graphics/icons/search-icon60x60.png");*/
+    -fx-background-image: url("graphics/icons/loupe_icon_glow.png");
+}
+
+.search-button:hover {
+    -fx-background-color: #ebc2ff;
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+.search-button:pressed {
+    -fx-scale-y: 0.9;
+    -fx-scale-x: 0.9;
+}
+
+.abort-button {
+    -fx-background-color: transparent;
+    -fx-background-size: 40px 40px;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+
+    /*-fx-background-image: url("graphics/icons/abort-icon60x60.png");*/
+    -fx-background-image: url("graphics/icons/x_icon_glow.png");
+}
+
+.abort-button:hover {
+    -fx-background-color: #ebc2ff;
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+.abort-button:pressed {
+    -fx-scale-y: 0.9;
+    -fx-scale-x: 0.9;
+}
+
+
+
+.colon-floor-button{
+    -fx-background-color: transparent;
+    -fx-background-size: 30px 30px;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+
+    -fx-background-image: url("graphics/icons/E_colon_neon_790x790.png");
+}
+
+.colon-floor-button:hover {
+    -fx-background-color: #ebc2ff;
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+.colon-floor-button:pressed {
+    -fx-scale-y: 0.9;
+    -fx-scale-x: 0.9;
+}
+
+.add-floor-button{
+    -fx-background-color: transparent;
+    -fx-background-size: 30px 30px;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+
+    -fx-background-image: url("graphics/icons/E_plus_neon_790x790.png");
+}
+
+.add-floor-button:hover {
+    -fx-background-color: #ebc2ff;
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+.add-floor-button:pressed {
+    -fx-scale-y: 0.9;
+    -fx-scale-x: 0.9;
+}
+
+.sub-floor-button{
+    -fx-background-color: transparent;
+    -fx-background-size: 30px 30px;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+
+    -fx-background-image: url("graphics/icons/E_minus_neon_790x790.png");
+}
+
+.sub-floor-button:hover {
+    -fx-background-color: #ebc2ff;
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+.sub-floor-button:pressed {
+    -fx-scale-y: 0.9;
+    -fx-scale-x: 0.9;
+}
+
+.add-parking-space-button{
+    -fx-background-color: transparent;
+    -fx-background-size: 30px 30px;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+
+    -fx-background-image: url("graphics/icons/P_plus_neon_790x790.png");
+}
+
+.add-parking-space-button:hover {
+    -fx-background-color: #ebc2ff;
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+.add-parking-space-button:pressed {
+    -fx-scale-y: 0.9;
+    -fx-scale-x: 0.9;
+}
+
+.sub-parking-space-button{
+    -fx-background-color: transparent;
+    -fx-background-size: 30px 30px;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+
+    -fx-background-image: url("graphics/icons/P_minus_neon_790x790.png");
+}
+
+.sub-parking-space-button:hover {
+    -fx-background-color: #ebc2ff;
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+.sub-parking-space-button:pressed {
+    -fx-scale-y: 0.9;
+    -fx-scale-x: 0.9;
+}
+
+.arrow-left-button{
+    -fx-background-color: transparent;
+    -fx-background-size: 40px 40px; /*30px 30px*/
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+
+    /*-fx-background-image: url("graphics/icons/arrow_left_icon_506x.png");*/
+    -fx-background-image: url("graphics/icons/arrow_left_pink_glow.png");
+}
+
+.arrow-left-button:hover {
+    -fx-background-color: #ebc2ff;
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+.arrow-left-button:pressed {
+    -fx-scale-y: 0.9;
+    -fx-scale-x: 0.9;
+}
+
+.arrow-right-button{
+    -fx-background-color: transparent;
+    -fx-background-size: 40px 40px; /* 40px 40px*/
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+
+    /*-fx-background-image: url("graphics/icons/arrow_right_icon_506x.png");*/
+    -fx-background-image: url("graphics/icons/arrow_right_pink_glow.png");
+}
+
+.arrow-right-button:hover {
+    -fx-background-color: #ebc2ff;
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+.arrow-right-button:pressed {
+    -fx-scale-y: 0.9;
+    -fx-scale-x: 0.9;
+}

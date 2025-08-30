@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- Basis-Koordinaten für das gesamte Projekt -->
+    <groupId>com.example</groupId>
+    <artifactId>ParkingApp</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <!-- 'pom' bedeutet, dass dieses Projekt nur andere Module zusammenfasst und keinen eigenen Code enthält. -->
+    <packaging>pom</packaging>
+
+    <name>Parking Parent</name>
+
+    <!-- Definiert die Untermodule, die zu diesem Projekt gehören. -->
+    <!-- Maven wird diese in der angegebenen Reihenfolge bauen. -->
+    <modules>
+        <module>Parkhaus</module>
+        <module>MyParkingFX-Bak12/MyParkingFX</module>
+    </modules>
+
+    <!-- Zentrale Eigenschaften, die in allen Modulen wiederverwendet werden können. -->
+    <!-- Dies vermeidet die Wiederholung von Versionsnummern und erleichtert Updates. -->
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <maven.compiler.release>21</maven.compiler.release>
+        <javafx.version>21.0.3</javafx.version>
+        <junit.version>5.10.2</junit.version>
+    </properties>
+
+    <!-- Zentrales Management der Abhängigkeitsversionen. -->
+    <!-- Die Module müssen nur noch groupId und artifactId angeben, die Version wird von hier geerbt. -->
+    <!-- Das stellt sicher, dass alle Module dieselbe Version einer Bibliothek verwenden. -->
+    <dependencyManagement>
+        <dependencies>
+            <!-- JavaFX-Abhängigkeiten für die GUI -->
+            <dependency>
+                <groupId>org.openjfx</groupId>
+                <artifactId>javafx-controls</artifactId>
+                <version>${javafx.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.openjfx</groupId>
+                <artifactId>javafx-fxml</artifactId>
+                <version>${javafx.version}</version>
+            </dependency>
+
+            <!-- Oracle Datenbanktreiber -->
+            <dependency>
+                <groupId>com.oracle.database.jdbc</groupId>
+                <artifactId>ojdbc11</artifactId>
+                <version>23.3.0.23.09</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+    <!-- Zentrales Management der Plugin-Konfigurationen. -->
+    <!-- Hier können Versionen und Standardkonfigurationen für Plugins festgelegt werden. -->
+    <build>
+        <pluginManagement>
+            <plugins>
+                <!-- Konfiguration für den Surefire-Plugin, der die Tests ausführt. -->
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-surefire-plugin</artifactId>
+                    <version>3.2.5</version>
+                </plugin>
+            </plugins>
+        </pluginManagement>
+    </build>
+
+</project>
